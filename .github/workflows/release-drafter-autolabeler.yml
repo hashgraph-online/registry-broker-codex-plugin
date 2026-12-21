@@ -26,6 +26,6 @@ jobs:
 
     steps:
       - name: Apply release labels
-        uses: release-drafter/release-drafter/autolabeler@eada3c96a64734dd381cfbda23511034e328ddb0
+        uses: release-drafter/release-drafter/autolabeler@219950ee989b0cc9e6515de35a006bb6686309b7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
